@@ -1,0 +1,34 @@
+employee and employeer
+
+
+Project/
+│
+├── app.py
+│
+├── templates/
+│   ├── main.html
+│   ├── login.html
+│   ├── signup.html
+│
+│   ├── student_dashboard.html
+│   ├── recruiter_dashboard.html
+│
+│   ├── student_profile.html
+│   ├── recruiter_profile.html
+│
+│   ├── job_search.html
+│   ├── post_job.html
+│
+├── static/
+│   ├── css/
+│   │   ├── main.css
+│   │   ├── login.css
+│   │   ├── signup.css
+│   │   ├── dashboard.css
+│   │   ├── profile.css
+│   │   └── job.css
+│   │
+│   ├── js/
+│   │   ├── login.js
+│   │   ├── signup.js
+│   │   └── dashboard.js
